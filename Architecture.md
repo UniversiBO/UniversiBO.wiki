@@ -1,4 +1,4 @@
-# Bundles
+## Bundles
 * UniversiboCoreBundle: User and Channel management
 * UniversiboContentBundle: News, Files and Link management
 * UniversiboDidacticsBundle: Faculties, Degree courses, Subjects
@@ -6,10 +6,12 @@
 * UniversiboSearchBundle: Zend Lucene integration
 * UniversiboSSOBundle: Shibboleth integration
 * UniversiboWebsiteBundle: Application specific controllers, entities, ...
-# What is a Channel?
+
+## What is a Channel?
 A channel is a container for services, like Files, News and Links
-# Third party bundles
-## Symfony
+
+## Third party bundles
+### Symfony
 * AsseticBundle
 * DoctrineBundle
 * DoctrineMigrationsBundle
@@ -20,10 +22,12 @@ A channel is a container for services, like Files, News and Links
 * SwiftmailerBundle
 * TwigBundle
 * WebProfilerBundle
-## Sensio
+
+### Sensio
 * SensioFrameworkExtraBundle
 * SensioGeneratorBundle
-## FOS
+
+### FOS
 * FOSUserBundle
 ## KNP
 * KnpPaginatorBundle
