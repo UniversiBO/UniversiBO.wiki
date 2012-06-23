@@ -1,3 +1,4 @@
+UniversiBO 3 follows has a standard Symfony 2.0 directory structure but using Composer.
 ## Bundles
 * UniversiboCoreBundle: User and Channel management
 * UniversiboContentBundle: News, Files and Link management
