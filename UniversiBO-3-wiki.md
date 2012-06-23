@@ -1,4 +1,4 @@
-# UniversiBO wiki
+UniversiBO is a Web Community joined by Students and Professor in Alma Mater Studiorum - University of Bologna, Italy since 2002.
 ## Focus on
 * [[Roadmap]]
 * [[Architecture|UniversiBO's architecture]]
