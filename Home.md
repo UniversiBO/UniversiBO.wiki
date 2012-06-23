@@ -4,5 +4,5 @@
 * [[Architecture|UniversiBO's architecture]]
 
 ## See also
-* [Italian documentation](http://universibo.sourceforge.net/)
-* [Italian Wiki](https://wiki.universibo.unibo.it/)
+* [Version 2 documentation (Italian)](http://universibo.sourceforge.net/)
+* [Wiki (Italian)](https://wiki.universibo.unibo.it/)
