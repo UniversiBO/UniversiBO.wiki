@@ -31,5 +31,5 @@ A channel is a container for services, like Files, News and Links
 ### FOS
 * *FOSUserBundle*
 
-## KNP
+### KNP
 * *KnpPaginatorBundle*
