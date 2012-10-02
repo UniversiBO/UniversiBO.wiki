@@ -1,7 +1,5 @@
 These legacy commands are not covered by a Selenium test:
-
-* CollaboratoreProfiloAdd
-* ContattoDocenteAdd
+## Critical
 * DidatticaGestione
 * FileDelete
 * FileDownload
@@ -15,3 +13,7 @@ These legacy commands are not covered by a Selenium test:
 * NewsDelete
 * ShowPersonalFiles
 * ShowPersonalSettings
+
+## Not critical
+* CollaboratoreProfiloAdd
+* ContattoDocenteAdd
