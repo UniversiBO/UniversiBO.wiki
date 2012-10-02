@@ -14,6 +14,5 @@ These legacy commands are not covered by a Selenium test:
 * InfoDidatticaEdit
 * LinkDelete
 * NewsDelete
-* RuoliAdminEdit
 * ShowPersonalFiles
 * ShowPersonalSettings
