@@ -5,7 +5,6 @@ These legacy commands are not covered by a Selenium test:
 * DidatticaGestione
 * FileDelete
 * FileDownload
-* FileEdit
 * FileStudentiComment
 * FileStudentiCommentDelete
 * FIleStudentiCommentEdit
