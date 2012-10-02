@@ -10,7 +10,7 @@ These legacy commands are not covered by a Selenium test:
 * FileStudentiCommentDelete
 * FIleStudentiCommentEdit
 * FileStudentiDelete
-* FilestudentiEdit
+* FileStudentiEdit
 * InfoDidatticaEdit
 * LinkDelete
 * NewsDelete
