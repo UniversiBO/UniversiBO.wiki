@@ -11,4 +11,4 @@ TBD
 
 ## Release 3.0.0
 * Convert all smarty templates to Twig
-* Port all legacy controllers to Symfony2
+* Drop all legacy stuff
