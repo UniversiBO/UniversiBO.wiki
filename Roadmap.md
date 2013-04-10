@@ -1,2 +1,3 @@
 ## Release 2.7.0
-* New layout
+* New [bootstrap](http://getbootstrap.com/) based layout
+* Comments
